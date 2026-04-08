@@ -64,7 +64,7 @@ def major_login(access_token, open_id, key_bytes, iv_bytes, platform_type=4):
         game_data.timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         game_data.game_name = "free fire"
         game_data.game_version = 1
-        game_data.version_code = "1.120.1"
+        game_data.version_code = "1.123.1"
         game_data.os_info = "Android OS 9 / API-28 (PI/rel.cjw.20220518.114133)"
         game_data.device_type = "Handheld"
         game_data.network_provider = "Verizon Wireless"
@@ -98,7 +98,7 @@ def major_login(access_token, open_id, key_bytes, iv_bytes, platform_type=4):
             "Expect": "100-continue",
             "X-Unity-Version": "2018.4.11f1",
             "X-GA": "v1 1",
-            "ReleaseVersion": "OB52"
+            "ReleaseVersion": "OB53"
         }
         edata = bytes.fromhex(hex_encrypted_data)
 
@@ -277,7 +277,7 @@ def make_clan_request(jwt_token, clan_id, endpoint):
             "Authorization": f"Bearer {jwt_token}",
             "X-Unity-Version": "2018.4.11f1",
             "X-GA": "v1 1",
-            "ReleaseVersion": "OB52",
+            "ReleaseVersion": "OB53",
             "Content-Type": "application/octet-stream",
             "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 11; SM-A305F Build/RP1A.200720.012)",
             "Host": base_url.replace("https://", ""),
@@ -335,7 +335,7 @@ def get_guild_name_with_token(guild_id, jwt_token):
             'Authorization': f'Bearer {jwt_token}',
             'X-Unity-Version': '2018.4.11f1',
             'X-GA': 'v1 1',
-            'ReleaseVersion': 'OB52',
+            'ReleaseVersion': 'OB53',
             'Content-Type': 'application/x-www-form-urlencoded',
         }
 
